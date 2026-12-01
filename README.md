@@ -13,14 +13,14 @@ I am pretty **excited** about it!
 
 ## **push to github**
 
-Cd /work/CamillaSørensen#7205/experimental_psycholinguistics_E2026
-git config --global user.name “camillasrensen”
-git config --global user.email camillasrensen311@gmail.com
-git config --global credential.helper store
-git add -A
-git commit -m "This is my very descriptive commit message"
-git push
-git pull
+* Cd /work/CamillaSørensen#7205/experimental_psycholinguistics_E2026
+* git config --global user.name “camillasrensen”
+* git config --global user.email camillasrensen311@gmail.com
+* git config --global credential.helper store
+* git add -A
+* git commit -m "This is my very descriptive commit message"
+* git push
+* git pull
 
 ## Subsection 2
 Here is a duck 🦆
