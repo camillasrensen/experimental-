@@ -1,4 +1,4 @@
-# experimental psycholinguistics
+# Experimental psycholinguistics
 
 ## Subsection 1
 
