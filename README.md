@@ -3,7 +3,8 @@
 ## Subsection 1
 
 This is my first markdown file.
-_ before and after for _italics_
+* M = markdown 
+* _ before and after for _italics_
 
 I am pretty **excited** about it!
 
