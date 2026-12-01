@@ -7,7 +7,7 @@ This is my first markdown file.
 * _Italics letters_: put _ before and after a word
 * **Bold letters**: put ** before and after a word 
 * Make a headline: put two hashtags ## before a sentence
-* UPPERCASE letters: *variablesname*.upper()
+* UPPERCASE letters: * variablesname *.upper()
 
 I am pretty **excited** about it!
 
